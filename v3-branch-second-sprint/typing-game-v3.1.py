@@ -69,7 +69,7 @@ RAW_WORDS = [
     "implementation", "infrastructure", "serialization", "virtualization",
     "microservices", "cryptography", "compatibility", "troubleshooting"
 ]
-DEFAULT_WORDS = sorted(list({w.strip().lower() for w in RAW_WORDS.split() if w.strip().isalpha()}))
+DEFAULT_WORDS = sorted(list({w.strip().lower() for w in RAW_WORDS if w.strip().isalpha()}))
 
 
 def load_words(filename="words.txt"):
